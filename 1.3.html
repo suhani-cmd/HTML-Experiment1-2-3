@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="exp1.3.css">
+</head>
+
+<body class="dark">
+
+  <header>
+    <h1>Admin Dashboard</h1>
+    <button id="modeToggle">☀ Light Mode</button>
+  </header>
+
+  <main>
+    
+    <aside class="card sidebar">
+      Navigation
+    </aside>
+
+   
+    <section class="cards">
+      <div class="card">Analytics</div>
+      <div class="card">Users</div>
+      <div class="card">Settings</div>
+    </section>
+  </main>
+
+
+  <script>
+    const toggleBtn = document.getElementById("modeToggle");
+    const body = document.body;
+
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("dark");
+      body.classList.toggle("light");
+
+      toggleBtn.textContent =
+        body.classList.contains("dark")
+          ? "☀ Light Mode"
+          : "🌙 Dark Mode";
+    });
+  </script>
+
+</body>
+</html>

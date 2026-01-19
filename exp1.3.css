@@ -1,0 +1,82 @@
+:root {
+  --bg-dark: linear-gradient(135deg, #0f172a, #020617);
+  --bg-light: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  --card-dark: rgba(255, 255, 255, 0.08);
+  --card-light: rgba(0, 0, 0, 0.08);
+  --text-dark: white;
+  --text-light: #020617;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+body.light {
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+main {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+.card {
+  background: var(--card-dark);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.sidebar {
+  width: 260px;
+  height: 480px;
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+}
+
+.cards .card {
+  width: 200px;
+  height: 120px;
+}
+
+body.light .card {
+  background: var(--card-light);
+  border-color: rgba(0,0,0,0.2);
+}
